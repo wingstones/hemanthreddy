@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hemanth Reddy R | Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Hemanth Reddy R — B.Sc Computer Science Student, aspiring Full Stack Developer.">
+
+  <!-- Modern Tech Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Link to External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Decorative Orbs -->
+  <div class="bg-orbs">
+    <div class="orb orb-indigo"></div>
+    <div class="orb orb-cyan"></div>
+  </div>
+
+  <!-- Mouse Glow -->
+  <div class="mouse-glow" id="mouseGlow"></div>
+
+  <!-- Header -->
+  <header id="navbar">
+    <div class="logo">HR.</div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav id="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hemanth Reddy R</h1>
+      <h2><span id="typing"></span></h2>
+      <p>I am a passionate B.Tech Computer Science Engineering student specializing in Artificial Intelligence and
+        Machine Learning. I have a strong interest in Full Stack Development, Artificial Intelligence, Python
+        Programming, and Cybersecurity. I enjoy building practical software projects, exploring emerging technologies,
+        and solving real-world engineering challenges through innovative and efficient solutions.</p>
+      <a href="#projects" class="btn">View Projects</a>
+    </div>
+
+    <div class="avatar-wrapper">
+      <div class="avatar-glow"></div>
+      <div class="avatar">HR</div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h1 class="section-title">About Me</h1>
+    <div class="card" style="margin-top:20px">
+      <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.8;">
+        Hello! I'm <strong>Hemanth Reddy R</strong>,currently pursuing a Bachelor of Technology (B.Tech.) in
+        Computer Science and Engineering (Artificial Intelligence and Machine Learning) at Amity University. I am
+        passionate about technology and have a strong interest in Full Stack Development, Artificial Intelligence,
+        Machine Learning, Python Programming, UI/UX Design, and Cybersecurity. I enjoy building innovative software
+        solutions, exploring emerging technologies, and solving real-world challenges through creative and efficient
+        approaches.
+      </p>
+      </p>
+      <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.8; margin-top: 15px;">
+        I enjoy learning new technologies and building clean, modular software projects. I believe that a solid
+        theoretical foundation combined with structured, hands-on engineering is the key to building robust systems.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h1 class="section-title">Skills</h1>
+    <div class="grid">
+      <div class="card">
+        <h3 class="tech-title">Languages &amp; Core</h3>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>Python</span><span>90%</span></div>
+          <div class="bar">
+            <div class="fill" style="width:90%"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>HTML &amp; CSS</span><span>95%</span></div>
+          <div class="bar">
+            <div class="fill" style="width:95%"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>Java &amp; C Programming</span><span>80%</span></div>
+          <div class="bar">
+            <div class="fill" style="width:80%"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>JavaScript</span><span>75%</span></div>
+          <div class="bar">
+            <div class="fill" style="width:75%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; gap: 20px;">
+        <div>
+          <h3 class="tech-title">Tools &amp; Workspaces</h3>
+          <div class="tech-pills">
+            <span class="pill">Git</span>
+            <span class="pill">GitHub</span>
+            <span class="pill">VS Code</span>
+            <span class="pill">MySQL</span>
+            <span class="pill">Figma</span>
+            <span class="pill">Canva</span>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="tech-title">Concepts</h3>
+          <div class="tech-pills">
+            <span class="pill">OOP</span>
+            <span class="pill">Data Structures</span>
+            <span class="pill">DBMS</span>
+            <span class="pill">Operating Systems</span>
+            <span class="pill">Networking</span>
+            <span class="pill">Cybersecurity Basics</span>
+            <span class="pill">Machine Learning</span>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="tech-title">Soft Skills</h3>
+          <div class="tech-pills">
+            <span class="pill">Communication</span>
+            <span class="pill">Leadership</span>
+            <span class="pill">Teamwork</span>
+            <span class="pill">Problem Solving</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education">
+    <h1 class="section-title">Education</h1>
+    <div class="timeline" style="margin-top: 25px;">
+      <div class="item">
+        <h3>Bachelor of Technology (B.Tech) in Computer Science and Engineering (Artificial Intelligence and
+          Machine Learning)</h3>
+        <div class="place">Amity University </div>
+        <p class="desc">
+          Pursuing a Bachelor of Technology (B.Tech.) in Computer Science and Engineering (Artificial Intelligence and
+          Machine Learning) at Amity University (2025 – Present), focusing on software development, AI, machine
+          learning, data structures and algorithms, and emerging technologies.
+        </p>
+        </p>
+      </div>
+      <div class="item">
+        <h3>Pre-University Education</h3>
+        <div class="place">Christ College of Science and Managment </div>
+        <p class="desc">Completed pre-university education in Science stream (PCMB) with distinction.</p>
+      </div>
+      <div class="item">
+        <h3>SSLC</h3>
+        <div class="place">New Oxford Primary and High School</div>
+        <p class="desc">Completed secondary school education with strong academic standing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h1 class="section-title">Projects</h1>
+    <div class="grid">
+
+      <div class="card project">
+        <div>
+          <h3>AI Video Generator</h3>
+          <p>Developed an automated AI-powered video generator in Python that processes scripts, renders animations,
+            compiles narration audio, and edits subtitles using FFmpeg.</p>
+        </div>
+        <div class="project-tech">
+          <span class="project-pill">Python</span>
+          <span class="project-pill">FFmpeg</span>
+          <span class="project-pill">AI APIs</span>
+        </div>
+      </div>
+
+      <div class="card project">
+        <div>
+          <h3>Portfolio Website</h3>
+          <p>Created this responsive portfolio website using modern semantic HTML, clean glassmorphic CSS animations,
+            and interactive JavaScript features.</p>
+        </div>
+        <div class="project-tech">
+          <span class="project-pill">HTML</span>
+          <span class="project-pill">CSS</span>
+          <span class="project-pill">JavaScript</span>
+        </div>
+      </div>
+
+      <div class="card project">
+        <div>
+          <h3>Task Planner</h3>
+          <p>Built a desktop task planner application in Python to automate reminders, track daily schedules, organize
+            notes, and schedule recurring tasks.</p>
+        </div>
+        <div class="project-tech">
+          <span class="project-pill">Python</span>
+          <span class="project-pill">Tkinter</span>
+          <span class="project-pill">SQLite</span>
+        </div>
+      </div>
+
+      <div class="card project">
+        <div>
+          <h3>Cybersecurity Projects</h3>
+          <p>Completed hands-on learning projects covering networking principles, secure protocols, Linux systems
+            engineering, and penetration testing fundamentals.</p>
+        </div>
+        <div class="project-tech">
+          <span class="project-pill">Linux</span>
+          <span class="project-pill">Networking</span>
+          <span class="project-pill">Security Basics</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h1 class="section-title">Contact Me</h1>
+    <div class="grid" style="align-items: start;">
+
+      <div class="card contact-info">
+        <h3 style="font-size: 20px; margin-bottom: 10px;">Get In Touch</h3>
+        <p style="color: var(--text-secondary); font-size: 14.5px; margin-bottom: 10px;">Feel free to reach out for
+          collaborations, project inquiries, or just to say hello.</p>
+
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div>
+            <div style="font-size: 11px; color: var(--text-secondary); text-transform: uppercase;">Email</div>
+            <div style="font-size: 14.5px; font-weight: 500;">hemanth@example.com</div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div style="font-size: 11px; color: var(--text-secondary); text-transform: uppercase;">Phone</div>
+            <div style="font-size: 14.5px; font-weight: 500;">+91 9876543210</div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div style="font-size: 11px; color: var(--text-secondary); text-transform: uppercase;">Location</div>
+            <div style="font-size: 14.5px; font-weight: 500;">Bengaluru, Karnataka, India</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <form onsubmit="event.preventDefault(); alert('Thank you! Message sent successfully. (Demo)');">
+          <input placeholder="Name" required type="text">
+          <input placeholder="Email" required type="email">
+          <textarea placeholder="Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>© 2026 Hemanth Reddy R | Designed using HTML, CSS &amp; JavaScript</footer>
+
+  <!-- Link to External JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
